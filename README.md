@@ -1,5 +1,7 @@
 # Board Result Performance Dashboard
 
+![Dashboard](dashboard.png)
+
 ## About
 An interactive Excel dashboard to analyze Board Examination results.
 It gives a clear city-wise view of student performance with slicers, charts and KPIs.
